@@ -103,6 +103,18 @@ The dashboard shows:
 * Requests
 * Python virtual environment
 
+## How to Seed Demo Data
+
+The local SQLite database is not committed to GitHub.
+
+To recreate the demo business data, run:
+
+```cmd
+cd /d E:\Upwork\serviceops-agent
+venv\Scripts\activate
+python scripts\seed_demo_data.py
+
+
 ## How to Run the Backend
 
 From Windows CMD:
